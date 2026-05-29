@@ -1,0 +1,26 @@
+# Mbed OS source (managed via .lib references, fetched by Mbed CLI)
+mbed-os/
+
+# Build outputs
+BUILD/
+cmake-build-*/
+build/
+out/
+
+# Compiled binaries
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+
+# IDE / OS
+.idea/
+.vscode/
+.vs/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local credentials override (do not commit WiFi passwords)
+mbed_app.local.json
